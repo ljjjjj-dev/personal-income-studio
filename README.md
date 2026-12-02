@@ -5,16 +5,16 @@
 <h1 align="center">personal-income-studio</h1>
 
 <p align="center">
-  极简美学风格的本地个人收入分析工作台，不依赖第三方，纯本地隐私存储。<br>
-  开箱即用的 <strong>12 组交互式 SVG 图表</strong>、跨年公平同期对比、年度目标预测、隐私一键打码与多工作表 Excel / JSON / CSV 导入导出。
+  本地运行的个人收入统计工具，装好 Node.js 就能直接跑，数据只存在本机。<br>
+  包含 <strong>12 组交互式 SVG 图表</strong>，支持跨年同期对比、年度预测、隐私一键打码，以及 Excel / JSON / CSV 导入导出。
 </p>
 
 <p align="center">
   <a href="https://github.com/ljjjjj-dev/personal-income-studio/actions/workflows/ci.yml"><img src="https://github.com/ljjjjj-dev/personal-income-studio/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT"></a>
-  <img src="https://img.shields.io/badge/Node.js-18%2B%20Zero--Dep-339933?logo=nodedotjs&logoColor=white" alt="Node.js 18+ Zero-Dep">
+  <img src="https://img.shields.io/badge/Node.js-18%2B-339933?logo=nodedotjs&logoColor=white" alt="Node.js 18+">
   <img src="https://img.shields.io/badge/Storage-Local%20JSON%20%2B%20Daily%20Backup-007AFF" alt="Local JSON">
-  <img src="https://img.shields.io/badge/UI-Apple%20HIG%20Light%20%26%20Dark-black?logo=apple" alt="Apple HIG">
+  <img src="https://img.shields.io/badge/Theme-Light%20%26%20Dark-black?logo=apple" alt="Light & Dark">
 </p>
 
 <p align="center">
@@ -33,8 +33,8 @@
 
 受传统 Excel 工资表启发，但摆脱密密麻麻的公式与手动拖拽——只需按月录入或一键沿用上月常规项，所有趋势、结构与跨年同期分析自动重算：
 
-1. **零依赖本地运行**：基于原生 Node.js 内置模块与浏览器原生 ES Modules + 手绘 SVG，无需 `npm install`，离线永久可用。
-2. **Apple 极简视觉体系**：采用 macOS Sequoia 磨砂侧边栏、Apple HIG 纯色系、统一圆润柱顶与明/暗双主题无缝切换，零视觉噪音。
+1. **不用装包，离线可用**：直接用 Node.js 内置模块和浏览器原生 SVG 跑起来，不需要 `npm install`，断网也能用。
+2. **清爽的浅色 / 深色界面**：贴近 macOS 原生风格，支持浅色与深色模式切换，图表和数字清晰好读。
 3. **跨年公平同期对比**：自动按「已录入月数」对齐同年同期口径（如 2026 前 10 个月 vs 2025 前 10 个月），避免全年与半年的失真对比。
 4. **一键沿用 & 灵活自定义科目**：抽屉式快捷录入支持「一键沿用上月常规项」，并可随时新增/管理自定义常规项或一次性款项（区分实际到手现金与公积金入账）。
 5. **一键隐私打码**：顶栏「隐私」开关即时遮蔽全部金额与文字洞察中的数字，截图或投屏时保护个人财务隐私。
