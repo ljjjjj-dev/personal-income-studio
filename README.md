@@ -5,6 +5,10 @@
 <h1 align="center">personal-income-studio</h1>
 
 <p align="center">
+  <strong>中文</strong> | <a href="README.en.md">English</a>
+</p>
+
+<p align="center">
   本地运行的个人收入统计工具，装好 Node.js 就能直接跑，数据只存在本机。<br>
   包含 <strong>12 组交互式 SVG 图表</strong>，支持跨年同期对比、年度预测、隐私一键打码，以及 Excel / JSON / CSV 导入导出。
 </p>
